@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+issueTrackerURL = ""
+
+[[mods]]
+modId = "tomslivestockoverhaul"
+version = "0.1.0"
+displayName = "Tom's Livestock Overhaul"
+authors = "YourName"
+description = '''Genetic-trait skinning and Punnett-square inheritance for Sheep, Chickens, Cows, Pigs and Wolves.'''
+
+[[dependencies.'tomslivestockoverhaul']]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1.0,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.'tomslivestockoverhaul']]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,1.22)"
+    ordering = "NONE"
+    side = "BOTH"
