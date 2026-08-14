@@ -10,7 +10,6 @@ NeoForge 1.21.1 mod. Punnett-square genetic trait system for Sheep, Chickens, Co
 - `RAGConfig` — every single trait gets its own configurable dominance-weight double (`config/rag-common.toml` after first run), so you can rebalance without touching code
 - `RAGAttachments` — the NeoForge data attachment that stores each animal's `Genotype`
 - `GeneticsEvents` — natural spawn groups share one random trait (like vanilla sheep wool colour), breeding draws one random allele from each parent
-- All 73 of your texture files, copied into `src/main/resources/assets/rag/textures/entity/<species>/`
 
 ## Building
 

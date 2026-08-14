@@ -5,9 +5,10 @@ issueTrackerURL = ""
 
 [[mods]]
 modId = "tomslivestockoverhaul"
-version = "0.1.0"
+version = "1.0.0"
 displayName = "Tom's Livestock Overhaul"
-authors = "YourName"
+logoFile = "icon.png"
+authors = "TomNotYung"
 description = '''Genetic-trait skinning and Punnett-square inheritance for Sheep, Chickens, Cows, Pigs and Wolves.'''
 
 [[dependencies.'tomslivestockoverhaul']]
